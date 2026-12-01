@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f8f1e8">
+<title>Shivam & Sakshi | #Shivakshi</title>
+<style>
+:root{--ivory:#fbf6ed;--paper:#fffaf2;--gold:#b68b4b;--rose:#b86f76;--ink:#453b39;--sage:#66765c}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ivory);color:var(--ink);font-family:Georgia,'Times New Roman',serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.22;background:radial-gradient(circle at 15% 20%,#e9c9bd 0 1px,transparent 2px),radial-gradient(circle at 80% 35%,#d5b878 0 1px,transparent 2px);background-size:44px 54px,63px 70px;z-index:0}
+.petal{position:fixed;top:-12vh;width:10px;height:16px;border-radius:80% 10% 80% 10%;background:#d99ca0;opacity:.55;z-index:5;pointer-events:none;animation:fall linear infinite}
+@keyframes fall{to{transform:translate3d(70px,115vh,0) rotate(600deg)}}
+section{position:relative;z-index:1;padding:76px 20px}.wrap{max-width:940px;margin:auto}
+.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:35px 18px;background:linear-gradient(135deg,#fbf6ed,#f3e6d9 55%,#fbf6ed)}
+.frame{width:min(760px,100%);padding:clamp(30px,7vw,76px) 22px;border:1px solid #c7a66c;outline:1px solid #dfcda9;outline-offset:8px;background:#fffaf0d9;box-shadow:0 18px 60px #826c4b16;position:relative}
+.kicker{letter-spacing:.25em;text-transform:uppercase;font-size:.72rem;color:var(--sage)}
+h1{font-size:clamp(2.8rem,8vw,5.8rem);font-weight:400;line-height:1.05;color:#9c6c59;margin:22px 0 8px}
+.hash{color:var(--gold);letter-spacing:.2em;font-size:1rem}
+.rule{width:90px;height:1px;background:var(--gold);margin:24px auto}
+.orn{font-size:1.5rem;color:var(--gold);letter-spacing:.5em}
+.btn{display:inline-block;margin:18px 6px 0;padding:13px 23px;border:1px solid var(--gold);border-radius:99px;color:#6d5541;text-decoration:none;background:#fffaf0;cursor:pointer;font:inherit}
+.btn.primary{background:#8b6b52;color:white;border-color:#8b6b52}
+.countdown{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:28px 0}
+.unit{min-width:72px;padding:12px 9px;background:#fff9f0;border:1px solid #e2d2b7}.unit strong{display:block;font-size:1.7rem;font-weight:400;color:#9c6c59}.unit span{font-size:.65rem;letter-spacing:.14em;text-transform:uppercase}
+h2{text-align:center;font-weight:400;font-size:clamp(2rem,5vw,3.1rem);color:#946c55;margin:0 0 12px}
+.lead{text-align:center;line-height:1.8;max-width:680px;margin:0 auto 34px;color:#74645b}
+.events{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.card{background:var(--paper);border:1px solid #e3d4ba;padding:26px 23px;box-shadow:0 12px 30px #725b3b0c}
+.card h3{font-size:1.5rem;font-weight:400;color:#a46e6d;margin:0 0 8px}
+.date{font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:16px}
+.line{padding:9px 0;border-bottom:1px solid #eee4d4;line-height:1.5}.line:last-child{border:0}
+.venue{margin-top:20px;background:#f2e8dc;padding:28px;text-align:center;line-height:1.8}
+.venue a{color:#876447}
+.schedule{max-width:650px;margin:auto}.schedule .line{display:flex;gap:18px;justify-content:space-between}.schedule b{font-weight:400;color:#9b6d5d}
+.families{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;text-align:center;margin:28px 0}
+.family{padding:22px;background:#fffaf2;border:1px solid #e3d4ba;line-height:1.8}
+form{max-width:580px;margin:auto;background:#fffaf2;border:1px solid #e3d4ba;padding:clamp(20px,5vw,36px)}
+label{display:block;margin:14px 0 6px;color:#725d50}
+input,select,textarea{width:100%;padding:13px;border:1px solid #d9c8ad;background:#fffdf8;border-radius:4px;font:inherit;color:var(--ink)}
+.checks{display:flex;gap:18px;flex-wrap:wrap}.checks label{display:flex;gap:7px;align-items:center}.checks input{width:auto}
+form button{width:100%;margin-top:22px;border:0;background:#287b50;color:white;padding:15px;border-radius:5px;font:inherit;font-size:1rem;cursor:pointer}
+footer{text-align:center;padding:40px 20px;color:#8b7768;letter-spacing:.08em}
+.small{font-size:.86rem;color:#88786c}
+@media(max-width:560px){section{padding:58px 16px}.schedule .line{gap:10px;font-size:.93rem}.frame{outline-offset:4px}}
+</style></head>
+<body>
+<div id="petals"></div>
+<header class="hero" id="home">
+ <div class="frame">
+  <div class="orn">✧ ❀ ✧</div>
+  <div class="kicker">॥ श्री गणेशाय नमः ॥</div>
+  <p style="margin:20px 0 0;color:#8b7567">With the blessings of Radhe Krishna</p>
+  <h1>Shivam <span style="font-size:.55em;color:#b68b4b">&</span> Sakshi</h1>
+  <div class="hash">♥ &nbsp; #SHIVAKSHI &nbsp; ♥</div>
+  <div class="rule"></div>
+  <p style="font-size:1.08rem;line-height:1.8;max-width:550px;margin:0 auto">With joyful hearts, we cordially invite you to celebrate our wedding and share in the beginning of our forever.</p>
+  <div class="countdown" aria-label="Wedding countdown">
+   <div class="unit"><strong id="days">--</strong><span>Days</span></div><div class="unit"><strong id="hours">--</strong><span>Hours</span></div><div class="unit"><strong id="mins">--</strong><span>Minutes</span></div><div class="unit"><strong id="secs">--</strong><span>Seconds</span></div>
+  </div>
+  <a class="btn primary" href="#events">Explore celebrations</a><a class="btn" href="#rsvp">RSVP</a>
+  <div class="orn" style="margin-top:25px">❧</div>
+ </div>
+</header>
+<section id="events"><div class="wrap">
+ <h2>Our Celebrations</h2><p class="lead">Two days of traditions, laughter, music and memories. We would be delighted to celebrate with you.</p>
+ <div class="events">
+  <article class="card"><h3>♪ Sangeet</h3><div class="date">Sunday · 7 February 2027</div><div class="line">7:00 PM onwards</div><div class="venue"><b>Nyasa Skydale</b><br>Near Chaani Talav, Behind Satyam Exotica,<br>Chaani, Vadodara – 391740<br><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Nyasa+Skydale+Chaani+Vadodara">Open map ↗</a></div></article>
+  <article class="card"><h3>♥ Wedding Day</h3><div class="date">Monday · 8 February 2027</div>
+   <div class="line">🌼 Haldi <b>9:00–10:00 AM</b></div><div class="line">🪔 Grah Shanti <b>10:00–11:30 AM</b></div><div class="line">🙏 Mosadu <b>11:00–11:30 AM</b></div><div class="line">🐎 Barat Start <b>3:30 PM</b></div><div class="line">💍 Hasta Melap <b>6:00 PM</b></div><div class="line">🍽 Dinner <b>6:30 PM</b></div><div class="line">♥ Vidaai <b>11:00 PM</b></div>
+   <div class="venue"><b>Shivam Party Plot</b><br>Near Canal, Sama-Savli Road,<br>Vadodara – 390024<br><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Shivam+Party+Plot+Sama+Savli+Road+Vadodara">Open map ↗</a></div>
+  </article>
+ </div>
+</div></section>
+<section style="background:#f3e9de"><div class="wrap">
+ <h2>With the Blessings of Our Families</h2><p class="lead">Your presence and blessings will make our celebrations truly special.</p>
+ <div class="families"><div class="family">Sashiben<br><b>&</b><br>Pawanbhai Ruhela</div><div class="family">Bhagaviben<br><b>&</b><br>Kalpeshbhai Brahmbhatt</div></div>
+ <p class="lead" style="margin-bottom:0">With love,<br><b style="color:#9b6d5d;font-size:1.35rem">Shivam & Sakshi</b><br>#Shivakshi ♥</p>
+</div></section>
+<section id="rsvp"><div class="wrap">
+ <h2>Will You Join Us?</h2><p class="lead">Please let us know which celebrations you'll attend. Your response opens WhatsApp with a ready-to-send message.</p>
+ <form id="rsvpForm">
+  <label for="guest">Your name</label><input id="guest" name="guest" placeholder="Enter your name" required>
+  <label>Which events will you attend?</label><div class="checks"><label><input type="checkbox" name="event" value="Sangeet – 7 February"> Sangeet</label><label><input type="checkbox" name="event" value="Wedding – 8 February"> Wedding</label></div>
+  <label for="count">Number of guests (including you)</label><select id="count"><option value="1">1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select>
+  <label for="note">Message (optional)</label><textarea id="note" rows="3" placeholder="Any note for Shivam & Sakshi"></textarea>
+  <button type="submit">Send RSVP on WhatsApp</button>
+  <p class="small">No account or login is needed to view this invitation. RSVP opens WhatsApp on your device.</p>
+ </form>
+</div></section>
+<footer>Made with love · #SHIVAKSHI ♥</footer>
+<script>
+const petals=document.getElementById('petals');for(let i=0;i<24;i++){let p=document.createElement('i');p.className='petal';p.style.left=Math.random()*100+'vw';p.style.animationDuration=(12+Math.random()*17)+'s';p.style.animationDelay=(-Math.random()*25)+'s';p.style.opacity=.2+Math.random()*.45;p.style.transform=`scale(${.55+Math.random()*.9})`;petals.appendChild(p)}
+const target=new Date('2027-02-08T00:00:00+05:30').getTime();function tick(){let d=Math.max(0,target-Date.now());for(const [id,v] of [['days',Math.floor(d/86400000)],['hours',Math.floor(d/3600000)%24],['mins',Math.floor(d/60000)%60],['secs',Math.floor(d/1000)%60]])document.getElementById(id).textContent=String(v).padStart(2,'0')}tick();setInterval(tick,1000);
+document.getElementById('rsvpForm').addEventListener('submit',e=>{e.preventDefault();let name=document.getElementById('guest').value.trim();let events=[...document.querySelectorAll('input[name="event"]:checked')].map(x=>x.value);let count=document.getElementById('count').value;let note=document.getElementById('note').value.trim();if(!name){alert('Please enter your name.');return}let msg=`❤️ Wedding RSVP – Shivam & Sakshi (#Shivakshi)\nName: ${name}\nGuests: ${count}\nAttending: ${events.length?events.join(', '):'Not specified'}${note?'\nMessage: '+note:''}\n\nThank you!`;window.open('https://wa.me/918512020737?text='+encodeURIComponent(msg),'_blank')});
+</script></body></html>
